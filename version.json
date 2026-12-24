@@ -1,8 +1,8 @@
 {
-  "version": "1.2",
-  "code": 3,
-  "released": "2026-12-21",
+  "version": "2.6",
+  "code": 17,
+  "released": "2026-12-24",
   "force": true,
-  "url": "https://github.com/prottyy00-design/autofd-update/releases/download/v1.2/AutoFD.apk",
-  "note": "Take photo now opens the camera directly."
+  "url": "https://github.com/prottyy00-design/autofd-update/releases/download/v2.6/AutoFD.apk",
+  "note": "New: WT message for an unknown dead body (UD)."
 }
